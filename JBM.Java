@@ -9,7 +9,7 @@ import java.util.Collections;
 import java.util.List;
 import java.util.Random;
 
-public class TypingApp {
+public class JBM {
 
     // বাংলা ৫০টি বর্ণ (স্বরবর্ণ + ব্যঞ্জনবর্ণ)
     private static final String BANGLA_50 = "অ আ ই ঈ উ ঊ ঋ এ ঐ ও ঔ ক খ গ ঘ ঙ চ ছ জ ঝ ঞ ট ঠ ড ঢ ণ ত থ দ ধ ন প ফ ব ভ ম য র ল শ ষ স হ ড় ঢ़ য় ৎ ং ঃ ঁ";
